@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 217,
     "timeDay": 162,
-    "timeWeek": 271,
-    "timeMonth": 231,
+    "timeWeek": 264,
+    "timeMonth": 228,
     "timeYear": 217,
     "dailyMinutesDown": {}
   },
@@ -30,8 +30,8 @@
     "uptimeYear": "100.00%",
     "time": 181,
     "timeDay": 119,
-    "timeWeek": 206,
-    "timeMonth": 185,
+    "timeWeek": 205,
+    "timeMonth": 182,
     "timeYear": 181,
     "dailyMinutesDown": {}
   },
@@ -48,8 +48,8 @@
     "uptimeYear": "100.00%",
     "time": 271,
     "timeDay": 377,
-    "timeWeek": 291,
-    "timeMonth": 272,
+    "timeWeek": 298,
+    "timeMonth": 266,
     "timeYear": 271,
     "dailyMinutesDown": {}
   },
@@ -66,7 +66,7 @@
     "uptimeYear": "100.00%",
     "time": 41,
     "timeDay": 32,
-    "timeWeek": 54,
+    "timeWeek": 52,
     "timeMonth": 45,
     "timeYear": 41,
     "dailyMinutesDown": {}
@@ -84,7 +84,7 @@
     "uptimeYear": "100.00%",
     "time": 41,
     "timeDay": 32,
-    "timeWeek": 53,
+    "timeWeek": 51,
     "timeMonth": 45,
     "timeYear": 41,
     "dailyMinutesDown": {}
@@ -102,7 +102,7 @@
     "uptimeYear": "100.00%",
     "time": 41,
     "timeDay": 31,
-    "timeWeek": 53,
+    "timeWeek": 51,
     "timeMonth": 45,
     "timeYear": 41,
     "dailyMinutesDown": {}
@@ -120,8 +120,8 @@
     "uptimeYear": "100.00%",
     "time": 41,
     "timeDay": 30,
-    "timeWeek": 53,
-    "timeMonth": 45,
+    "timeWeek": 51,
+    "timeMonth": 44,
     "timeYear": 41,
     "dailyMinutesDown": {}
   },
@@ -131,14 +131,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "server-1",
     "status": "up",
-    "uptime": "99.75%",
+    "uptime": "99.76%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.75%",
+    "uptimeYear": "99.76%",
     "time": 124,
     "timeDay": 116,
-    "timeWeek": 134,
+    "timeWeek": 131,
     "timeMonth": 126,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -160,7 +160,7 @@
     "uptimeYear": "99.76%",
     "time": 151,
     "timeDay": 141,
-    "timeWeek": 164,
+    "timeWeek": 162,
     "timeMonth": 155,
     "timeYear": 151,
     "dailyMinutesDown": {
@@ -174,21 +174,22 @@
     "url": "host4.raszio.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "server-4",
-    "status": "up",
+    "status": "down",
     "uptime": "99.77%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.77%",
     "time": 151,
     "timeDay": 141,
-    "timeWeek": 164,
+    "timeWeek": 163,
     "timeMonth": 155,
     "timeYear": 151,
     "dailyMinutesDown": {
       "2026-10-16": 21,
       "2026-11-01": 57,
-      "2026-10-31": 111
+      "2026-10-31": 111,
+      "2026-12-10": 1
     }
   },
   {
@@ -196,21 +197,22 @@
     "url": "host5.raszio.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "server-5",
-    "status": "up",
+    "status": "down",
     "uptime": "99.78%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.78%",
     "time": 152,
     "timeDay": 140,
-    "timeWeek": 164,
+    "timeWeek": 163,
     "timeMonth": 155,
     "timeYear": 152,
     "dailyMinutesDown": {
       "2026-10-16": 17,
       "2026-11-01": 57,
-      "2026-10-31": 107
+      "2026-10-31": 107,
+      "2026-12-10": 0
     }
   }
 ]
