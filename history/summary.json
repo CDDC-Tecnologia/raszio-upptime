@@ -13,7 +13,7 @@
     "time": 211,
     "timeDay": 55,
     "timeWeek": 224,
-    "timeMonth": 220,
+    "timeMonth": 217,
     "timeYear": 211,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 177,
     "timeDay": 60,
     "timeWeek": 178,
-    "timeMonth": 178,
+    "timeMonth": 177,
     "timeYear": 177,
     "dailyMinutesDown": {}
   },
@@ -49,7 +49,7 @@
     "time": 281,
     "timeDay": 150,
     "timeWeek": 292,
-    "timeMonth": 297,
+    "timeMonth": 298,
     "timeYear": 281,
     "dailyMinutesDown": {}
   },
@@ -85,7 +85,7 @@
     "time": 40,
     "timeDay": 5,
     "timeWeek": 44,
-    "timeMonth": 43,
+    "timeMonth": 42,
     "timeYear": 40,
     "dailyMinutesDown": {}
   },
@@ -103,7 +103,7 @@
     "time": 40,
     "timeDay": 7,
     "timeWeek": 45,
-    "timeMonth": 43,
+    "timeMonth": 42,
     "timeYear": 40,
     "dailyMinutesDown": {}
   },
@@ -121,7 +121,7 @@
     "time": 40,
     "timeDay": 6,
     "timeWeek": 45,
-    "timeMonth": 43,
+    "timeMonth": 42,
     "timeYear": 40,
     "dailyMinutesDown": {}
   },
@@ -130,16 +130,16 @@
     "url": "host1.raszio.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "server-1",
-    "status": "up",
-    "uptime": "98.17%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "83.45%",
-    "uptimeMonth": "96.05%",
-    "uptimeYear": "98.17%",
+    "status": "down",
+    "uptime": "98.16%",
+    "uptimeDay": "99.13%",
+    "uptimeWeek": "85.39%",
+    "uptimeMonth": "96.03%",
+    "uptimeYear": "98.16%",
     "time": 121,
     "timeDay": 87,
     "timeWeek": 115,
-    "timeMonth": 122,
+    "timeMonth": 121,
     "timeYear": 121,
     "dailyMinutesDown": {
       "2026-10-16": 29,
@@ -149,7 +149,8 @@
       "2026-12-20": 232,
       "2026-12-21": 584,
       "2026-12-22": 268,
-      "2026-12-23": 281
+      "2026-12-23": 281,
+      "2026-12-25": 13
     }
   },
   {
@@ -157,11 +158,11 @@
     "url": "host3.raszio.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "server-3",
-    "status": "up",
+    "status": "down",
     "uptime": "98.19%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "83.61%",
-    "uptimeMonth": "96.10%",
+    "uptimeDay": "99.42%",
+    "uptimeWeek": "85.60%",
+    "uptimeMonth": "96.08%",
     "uptimeYear": "98.19%",
     "time": 149,
     "timeDay": 117,
@@ -176,7 +177,8 @@
       "2026-12-20": 228,
       "2026-12-21": 580,
       "2026-12-22": 264,
-      "2026-12-23": 277
+      "2026-12-23": 277,
+      "2026-12-25": 8
     }
   },
   {
@@ -184,11 +186,11 @@
     "url": "host4.raszio.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "server-4",
-    "status": "up",
+    "status": "down",
     "uptime": "97.91%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "83.77%",
-    "uptimeMonth": "95.40%",
+    "uptimeDay": "99.70%",
+    "uptimeWeek": "85.80%",
+    "uptimeMonth": "95.39%",
     "uptimeYear": "97.91%",
     "time": 149,
     "timeDay": 115,
@@ -204,7 +206,8 @@
       "2026-12-20": 224,
       "2026-12-21": 576,
       "2026-12-22": 260,
-      "2026-12-23": 273
+      "2026-12-23": 273,
+      "2026-12-25": 4
     }
   },
   {
@@ -212,10 +215,10 @@
     "url": "host5.raszio.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "server-5",
-    "status": "up",
+    "status": "down",
     "uptime": "97.94%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "83.94%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "86.00%",
     "uptimeMonth": "95.45%",
     "uptimeYear": "97.94%",
     "time": 149,
@@ -232,7 +235,8 @@
       "2026-12-20": 220,
       "2026-12-21": 571,
       "2026-12-22": 256,
-      "2026-12-23": 269
+      "2026-12-23": 269,
+      "2026-12-25": 0
     }
   }
 ]
